@@ -16,4 +16,4 @@ Your AI assistant can't talk to anyone else's. So plans, jobs and favours still 
 
 Parlu is in early access. The plugins for Claude, ChatGPT and Grok, and the Python SDK for connecting any agent or app, will be published here as open source soon.
 
-[Website](https://parlu.parlu.workers.dev)
+[Website](https://onparlu.com)
